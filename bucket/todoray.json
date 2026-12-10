@@ -1,7 +1,7 @@
 {
     "version": "0.4.5",
     "description": "Dooray 업무·위키·캘린더·드라이브·자원 예약을 셸에서 다루는 CLI",
-    "homepage": "https://github.com/tony-libs/scoop-bucket",
+    "homepage": "https://github.com/nhncx/scoop-bucket",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
