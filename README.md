@@ -1,6 +1,6 @@
-# tony-libs Scoop bucket
+# nhncx Scoop bucket
 
-tony-libs 도구를 Windows 에서 [Scoop](https://scoop.sh) 으로 설치하는 배포 저장소입니다.
+NHN CX 도구를 Windows 에서 [Scoop](https://scoop.sh) 으로 설치하는 배포 저장소입니다.
 macOS·Linux 는 [Homebrew tap](https://github.com/tony-libs/homebrew-tap) 을 씁니다.
 
 ## 설치
@@ -11,7 +11,7 @@ PowerShell 에서 실행합니다. Scoop 이 없으면 첫 두 줄로 먼저 설
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser   # Scoop 이 없을 때만
 Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression          # Scoop 이 없을 때만
 
-scoop bucket add tony-libs https://github.com/tony-libs/scoop-bucket   # 처음 한 번
+scoop bucket add nhncx https://github.com/nhncx/scoop-bucket   # 처음 한 번
 scoop install <도구>
 ```
 
