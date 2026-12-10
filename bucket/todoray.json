@@ -5,11 +5,11 @@
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/tony-libs/homebrew-tap/releases/download/todoray-v0.4.5/todoray_v0.4.5_windows_amd64.zip",
+            "url": "https://github.com/nhncx/scoop-bucket/releases/download/todoray-v0.4.5/todoray_v0.4.5_windows_amd64.zip",
             "hash": "620e045d2a10e8e0a60da66e29c0876a3741c3aa659842ece488950f68057e02"
         },
         "arm64": {
-            "url": "https://github.com/tony-libs/homebrew-tap/releases/download/todoray-v0.4.5/todoray_v0.4.5_windows_arm64.zip",
+            "url": "https://github.com/nhncx/scoop-bucket/releases/download/todoray-v0.4.5/todoray_v0.4.5_windows_arm64.zip",
             "hash": "6b8838e36fe0b571e793ad5c31f0ec357c29d31f8ba29462343eb36225c1c31b"
         }
     },
