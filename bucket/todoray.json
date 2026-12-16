@@ -1,16 +1,16 @@
 {
-    "version": "0.5.0",
+    "version": "0.6.0",
     "description": "Dooray 업무·위키·캘린더·드라이브·자원 예약을 셸에서 다루는 CLI",
     "homepage": "https://github.com/nhncx/scoop-bucket",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nhncx/scoop-bucket/releases/download/todoray-v0.5.0/todoray_v0.5.0_windows_amd64.zip",
-            "hash": "f2740595b6dd0a63a15e81dba116e80d93234e4f57e66523f601a719c71bf9e1"
+            "url": "https://github.com/nhncx/scoop-bucket/releases/download/todoray-v0.6.0/todoray_v0.6.0_windows_amd64.zip",
+            "hash": "e73b05aadb6086c10d11d07c0f96d7e74baf18bf322bad9e697435e6d28c565d"
         },
         "arm64": {
-            "url": "https://github.com/nhncx/scoop-bucket/releases/download/todoray-v0.5.0/todoray_v0.5.0_windows_arm64.zip",
-            "hash": "128f00a17482081d3c82b780d568b43f26323f7400ed8d8df681cf4eca0e45a1"
+            "url": "https://github.com/nhncx/scoop-bucket/releases/download/todoray-v0.6.0/todoray_v0.6.0_windows_arm64.zip",
+            "hash": "44f4c965dd137771a850150b6912a3c2d4cbc02ed5a00bf1b813a55635e26e17"
         }
     },
     "bin": "todoray.exe",
